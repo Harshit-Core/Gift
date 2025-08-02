@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juvi Special Transition</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gift.css">
+
+</head>
+<body>
+
+  <!-- Headings at the top -->
+  <h2 id="heading1" style="display:block;"> I Don't have the Money To buy You This.... <br>
+    So i made It Instead</h2>
+  <h2 id="heading2" style="display:none;">The Results are MinGBlowing....CCTV</h2>
+  <h2 id="heading3" style="display:none;">"Happy Birthday, Madam ji"<br>
+    One Day I will Gift You This, 𝘐 𝘗𝘳𝘰𝘮𝘪𝘴𝘦
+    <img src="4.gif" id="result-gif" style="display:none; max-width: 50px; max-height: 200px; margin: 16px auto 0 auto; border-radius: 16px; box-shadow: 0 0 10px #fff2; z-index: 11; position: relative;" />
+  </h2>
+
+  <!-- Image 1 -->
+  <img src="1.png" class="screen visible" id="img1" />
+
+  <!-- Animation Video -->
+  <video id="animation" class="screen" src="2.mp4"></video>
+
+
+
+  <!-- Image 2 and Video 2 (side by side) -->
+  <div id="result-container" style="display:none; width: 100%; display: flex; justify-content: center; align-items: center; gap: 24px;">
+    <img src="3.JPG" class="screen" id="img2" style="margin:0;" />
+  </div>
+
+
+  <!-- Buttons -->
+  <button id="btn1">Take Photo</button>
+  <button id="btn2" style="display:none;">See Your Photo</button>
+
+  <!-- Background Music -->
+  <audio id="bgmusic" autoplay loop>
+    <source src="turnaround.mp3" type="audio/mpeg">
+    Your browser does not support the Cool audio Which was Exclusively selected by Harshit GOAT.
+  </audio>
+
+
+<script src="gift.js"></script>
+</body>
+</html>
